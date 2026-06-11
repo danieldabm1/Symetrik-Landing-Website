@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Contact | SYMETRIK Contracting</title>
+    <meta name="description" content="Contact SYMETRIK Contracting for residential, commercial, and owner's representation services in the Washington, DC metro area.">
+    <link rel="icon" href="assets/icons/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <header class="site-header header-light">
+      <div class="nav-wrap">
+        <a class="brand" href="index.html" aria-label="SYMETRIK Contracting home">
+          <img class="logo-light" src="assets/logos/symetrik-white.png" alt="SYMETRIK Contracting">
+          <img class="logo-dark" src="assets/logos/symetrik-black.png" alt="SYMETRIK Contracting">
+        </a>
+        <button class="nav-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+          <span></span>
+        </button>
+        <nav class="main-nav" aria-label="Primary navigation">
+          <a href="index.html">Home</a>
+          <a href="commercial.html">Commercial</a>
+          <a href="owners-rep.html">Owner's Rep</a>
+          <a href="residential.html">Residential</a>
+          <a href="contact.html" aria-current="page">Contact</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section light" style="padding-top: 170px;">
+        <div class="container contact-layout">
+          <div class="contact-panel">
+            <p class="eyebrow dark">Contact Us</p>
+            <h1>Let's talk about your project.</h1>
+            <p>Tell us what you are planning, what stage you are in, and where you could use support. We will follow up directly.</p>
+
+            <div class="contact-details">
+              <div class="contact-detail">
+                <span>Phone</span>
+                <a href="tel:12402588650">240-258-8650</a>
+              </div>
+              <div class="contact-detail">
+                <span>Email</span>
+                <a href="mailto:info@symetrikcontracting.com">info@symetrikcontracting.com</a>
+              </div>
+              <div class="contact-detail">
+                <span>Address</span>
+                Silver Spring, MD
+              </div>
+              <div class="contact-detail">
+                <span>Social</span>
+                <a href="https://www.linkedin.com/company/symetrik-contracting/" target="_blank" rel="noreferrer">LinkedIn</a>
+                <br>
+                <a href="https://www.instagram.com/symetrikcontracting?utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" action="https://api.web3forms.com/submit" method="POST" data-contact-form>
+            <input type="hidden" name="access_key" value="448f0494-796d-4f44-a88d-d1e78da80489">
+            <input type="hidden" name="subject" value="New website inquiry for SYMETRIK Contracting">
+            <input type="hidden" name="from_name" value="SYMETRIK Contracting Website">
+            <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display: none;">
+
+            <div class="field">
+              <label for="name">Name</label>
+              <input id="name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" required></textarea>
+            </div>
+            <button class="button dark" type="submit">Submit Form</button>
+            <p class="form-status" data-form-status aria-live="polite"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <a class="footer-logo" href="index.html" aria-label="SYMETRIK Contracting home">
+            <img src="assets/logos/symetrik-white.png" alt="SYMETRIK Contracting">
+          </a>
+          <nav class="footer-links" aria-label="Footer navigation">
+            <a href="residential.html">Residential</a>
+            <a href="commercial.html">Commercial</a>
+            <a href="owners-rep.html">Owner's Rep</a>
+            <a href="contact.html">Contact</a>
+          </nav>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/company/symetrik-contracting/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.instagram.com/symetrikcontracting?utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
+          </div>
+        </div>
+        <div class="footer-meta">Silver Spring, MD | 240-258-8650 | info@symetrikcontracting.com</div>
+      </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+  </body>
+</html>
