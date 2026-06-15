@@ -223,6 +223,16 @@ body.nav-open .nav-toggle span::after {
     linear-gradient(0deg, rgba(27, 28, 31, 0.62), rgba(27, 28, 31, 0.04) 48%);
 }
 
+.home-hero::before {
+  background-position: center 42%;
+}
+
+.home-hero::after {
+  background:
+    linear-gradient(90deg, rgba(27, 28, 31, 0.72), rgba(27, 28, 31, 0.28) 56%, rgba(27, 28, 31, 0.08)),
+    linear-gradient(0deg, rgba(27, 28, 31, 0.5), rgba(27, 28, 31, 0.02) 48%);
+}
+
 .hero-content {
   position: relative;
   z-index: 2;
@@ -408,6 +418,10 @@ button.button {
   color: rgba(27, 28, 31, 0.86);
 }
 
+.about-copy p {
+  color: rgba(27, 28, 31, 0.86);
+}
+
 .stats-strip {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
@@ -416,10 +430,23 @@ button.button {
   border: 1px solid var(--line);
 }
 
+.home-stats {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+
 .stat {
   min-height: 154px;
   padding: 28px;
   background: var(--white);
+}
+
+.home-stats .stat {
+  display: flex;
+  min-height: 174px;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
 }
 
 .stat strong {
@@ -935,6 +962,10 @@ button.button {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
+  .home-stats {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
   .image-grid {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }
@@ -943,6 +974,8 @@ button.button {
 @media (max-width: 860px) {
   .nav-wrap {
     min-height: 76px;
+    position: relative;
+    z-index: 80;
   }
 
   .brand {
@@ -951,19 +984,23 @@ button.button {
 
   .nav-toggle {
     display: inline-flex;
-    z-index: 70;
+    z-index: 90;
   }
 
   .main-nav {
     position: fixed;
     inset: 0;
-    z-index: 60;
+    z-index: 70;
     display: flex;
     flex-direction: column;
     justify-content: center;
     align-items: center;
     gap: 22px;
-    background: rgba(27, 28, 31, 0.98);
+    min-height: 100svh;
+    height: 100dvh;
+    padding: 112px 24px 56px;
+    overflow-y: auto;
+    background: var(--charcoal);
     color: var(--white);
     font-size: 0.92rem;
     opacity: 0;
@@ -979,16 +1016,22 @@ button.button {
   }
 
   body.nav-open .site-header {
+    inset: 0;
+    min-height: 100svh;
+    height: 100dvh;
+    z-index: 1000;
     color: var(--white);
-    background: transparent;
+    background: var(--charcoal);
     border-color: transparent;
+    backdrop-filter: none;
+    overflow: hidden;
   }
 
-  body.nav-open .logo-dark {
+  body.nav-open .site-header .logo-dark {
     display: none;
   }
 
-  body.nav-open .logo-light {
+  body.nav-open .site-header .logo-light {
     display: block;
   }
 

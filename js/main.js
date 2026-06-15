@@ -4,6 +4,23 @@ const nav = document.querySelector(".main-nav");
 const form = document.querySelector("[data-contact-form]");
 const statusEl = document.querySelector("[data-form-status]");
 
+if (window.location.protocol === "file:") {
+  const localRoutes = {
+    "/": "index.html",
+    "/commercial": "commercial.html",
+    "/owners-rep": "owners-rep.html",
+    "/residential": "residential.html",
+    "/contact": "contact.html",
+  };
+
+  document.querySelectorAll("a[href]").forEach((link) => {
+    const href = link.getAttribute("href");
+    if (localRoutes[href]) {
+      link.setAttribute("href", localRoutes[href]);
+    }
+  });
+}
+
 function setHeaderState() {
   if (!header || header.classList.contains("header-light") || header.classList.contains("header-dark")) {
     return;

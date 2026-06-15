@@ -20,7 +20,15 @@ function checkReference(from, value) {
     return;
   }
 
-  const target = path.resolve(root, cleaned);
+  const routeMap = {
+    "/": "index.html",
+    "/commercial": "commercial.html",
+    "/owners-rep": "owners-rep.html",
+    "/residential": "residential.html",
+    "/contact": "contact.html",
+  };
+  const mapped = routeMap[cleaned] || cleaned.replace(/^\.\.\/assets\//, "assets/");
+  const target = path.resolve(root, mapped.replace(/^\/+/, ""));
   referenced.push({ from, value: cleaned });
 
   if (!fs.existsSync(target)) {
